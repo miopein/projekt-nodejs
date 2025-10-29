@@ -1,0 +1,35 @@
+*{
+    text-align: center;
+}
+body {
+    font-family: Arial;
+    background-color: #d9e1eb;
+    padding: 20px;
+}
+
+h1 {
+    color: rgb(139, 0, 76);
+}
+
+#comments {
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+    width: 50%;
+    float: left;
+}
+
+.comment {
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+}
+form{
+    text-align: center;
+}
+
+form input {
+    border-radius: 10%;
+    margin: 1px;
+    padding: 1px;
+}
